@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { @apply bg-white text-gray-800; }
+@media (prefers-color-scheme: dark) { body { @apply bg-neutral-950 text-neutral-100; } }
+
+.text-muted-foreground { @apply text-gray-500; }
+.bg-muted { @apply bg-gray-100 dark:bg-neutral-900; }
+.bg-primary { @apply bg-blue-600; }
+.text-primary-foreground { @apply text-white; }
+.border-primary { @apply border-blue-600; }
+.hover\:bg-accent:hover { @apply bg-gray-50 dark:bg-neutral-800; }
